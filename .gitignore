@@ -1,0 +1,70 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks registered in VS Code
+.vscode/
+
+# Flutter/Dart related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+
+# Symbolication logging
+utmp/
+
+# Android related
+**/android/**/generated/
+**/android/app/src/main/res/generated/
+**/android/local.properties
+**/android/key.properties
+**/android/app/google-services.json
+**/android/.gradle/
+**/android/captures/
+**/android/gradle/
+**/android/gradlew
+**/android/gradlew.bat
+
+# iOS/macOS related
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Pods/
+**/ios/.generated/
+**/ios/*.mode1v3
+**/ios/*.mode2v3
+**/ios/*.perspectivev3
+**/ios/DerivedData/
+**/ios/Runner/GeneratedPluginRegistrants.h
+**/ios/Runner/GeneratedPluginRegistrants.m
+**/ios/ServiceDefinitions.json
+**/ios/Runner/project.xcworkspace/xcuserdata/
+**/ios/Runner/project.xcworkspace/xcshareddata/
+
+# Windows related
+**/windows/flutter/generated_config.inc
+
+# Web related
+.dart_tool/chrome-device/
+
+# Sensitive data (Environment variables)
+.env
+.env
